@@ -1,0 +1,11 @@
+[project]
+name = "dentes1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "keras>=3.15.0",
+    "tensorflow>=2.21.0",
+]
